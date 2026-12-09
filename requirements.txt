@@ -1,0 +1,7 @@
+numpy
+matplotlib
+scikit-learn
+jupyter
+nbconvert
+ipykernel
+pytest
